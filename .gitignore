@@ -1,0 +1,10 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+release/
+target/
+.env
+test-results/
+apps/desktop/src-tauri/engine/
